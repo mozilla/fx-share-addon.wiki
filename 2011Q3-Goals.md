@@ -18,15 +18,15 @@
 ## milestone 1 (cleanup and tests)
 
 * reimlementation of existing core f1 functionality on owa, fully client side jetpack 
-* move server API into the builtin webapps
-* client side OAuth to be used initially, moving to alternatives as services come on board
-* oauthorizer initially used for oauth support
+* move server API into the builtin webapps (largely done for twitter/facebook)
+* client side OAuth to be used initially, moving to alternatives as services come on board (largely done)
+* oauthorizer initially used for oauth support (done)
 * move existing tests to jetpack tests, some may now apply to owa jetpack more than f1
 * figure out release process with dependencies
   (f1 bundled with owa, owa bundled with f1, or seperate distro with dependency
   issues that amo doesn't support)
-* start using bugzilla again for tracking, get existing bugs closed or moved to labs/share component
-* figure out branching/release mechanism for inter*project dependencies
+* start using bugzilla again for tracking, get existing bugs closed or moved to labs/share component (bugs triaged, planning in progress)
+* figure out branching/release mechanism for inter*project dependencies (in progress)
 * reexamine multiple account support
 * settle on postmessage mechanism and get it implemented (eg. Mark Hammonds work
   on using jetpack ports?) (schedule something with myk)
