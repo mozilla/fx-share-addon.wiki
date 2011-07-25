@@ -1,9 +1,8 @@
-Welcome to the fx-share-addon wiki!
+Welcome to the Firefox Share wiki! Firefox Share is the new name for F1 by Mozilla.  Firefox Share is a jetpack addon using OpenWebApps to provide an awesome Sharing experience for Firefox users.
 
 **F1 Discussion**
 
 * [General](http://groups.google.com/group/mozilla-labs)
-* [F1 Feedback](http://feedback.mozillalabs.com/forums/107731-mozilla-f1)
 
 **F1 development information**
 
