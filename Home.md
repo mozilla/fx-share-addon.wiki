@@ -6,6 +6,6 @@ Welcome to the Firefox Share wiki! Firefox Share is the new name for F1 by Mozil
 
 **F1 development information**
 
-* [[F1 q3 goals]]
+* [[2011Q3-Goals]]
 * [[Git flow, patch and review process]]
 * [Bugs](https://bugzilla.mozilla.org/buglist.cgi?bug_status=UNCONFIRMED&bug_status=NEW&bug_status=ASSIGNED&bug_status=REOPENED&component=F1&product=Mozilla Labs)
